@@ -1,0 +1,9 @@
+backend/venv/
+.venv/
+venv/
+node_modules/
+dist/
+.env
+**/.env
+*.db
+__pycache__/

@@ -1,0 +1,6 @@
+{
+  "name": "InterviewPro AI",
+  "description": "Intelligent AI-powered Interview Preparation Agent with structured training, mock interviews, resume analysis, question bank, and performance analytics powered by IBM watsonx.ai.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
